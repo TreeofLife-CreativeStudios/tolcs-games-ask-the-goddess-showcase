@@ -1,7 +1,7 @@
 # Ask the Goddess
 
-**An original TOLCS Games tabletop experience**  
-Tree of Life Creative Studios — Games & Interactive Entertainment
+**An original TOLDS Games tabletop experience**  
+Tree of Life Discovery Studios — Games & Interactive Entertainment
 
 Ask the Goddess is a learning-through-play card game created by **Jessica Bronson**. It introduces players to ritual tools and concepts found across pagan spiritual paths through an approachable tabletop experience.
 
@@ -34,17 +34,17 @@ This public repository does not contain:
 - Proprietary production specifications
 - Private manufacturer research or quotations
 
-Complete development materials are maintained in a private Tree of Life Creative Studios repository.
+Complete development materials are maintained in a private Tree of Life Discovery Studios repository.
 
-## TOLCS Games
+## TOLDS Games
 
-Ask the Goddess is part of **TOLCS Games**, the games and interactive-entertainment division of Tree of Life Creative Studios.
+Ask the Goddess is part of **TOLDS Games**, the games and interactive-entertainment division of Tree of Life Discovery Studios.
 
-[Explore TOLCS Games](https://github.com/TreeofLife-CreativeStudios/tolcs-games)
+[Explore TOLDS Games](https://github.com/TreeofLife-DiscoveryStudios/tolcs-games)
 
 ## Creator
 
 Created by **Jessica Bronson**.  
-An original Tree of Life Creative Studios project.
+An original Tree of Life Discovery Studios project.
 
 All rights reserved.
